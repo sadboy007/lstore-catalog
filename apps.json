@@ -1,0 +1,12 @@
+[
+  {
+    "id": "com.zero.citychasers",
+    "name": "Zero: City Chasers",
+    "description": "Публичная бета-версия игры (1.0.0d)",
+    "versionCode": 1,
+    "versionName": "1.0.0d",
+    "sizeMb": 194,
+    "iconUrl": "https://githubusercontent.com",
+    "apkUrl": "https://github.com"
+  }
+]
