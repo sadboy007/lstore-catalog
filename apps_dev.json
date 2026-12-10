@@ -6,8 +6,8 @@
     "versionCode": 1,
     "versionName": "1.0.0d",
     "sizeMb": 194,
-    "iconUrl": "raw.githubusercontent.com/sadboy007/lstore-catalog/main/icons/new_icon_g2upd2.png",
-    "apkUrl": "github.com/sadboy007/zero-citychasers-release/releases/download/beta/beta_1.0.0debug.apk"
+    "iconUrl": "https://raw.githubusercontent.com/sadboy007/lstore-catalog/main/icons/new_icon_g2upd2.png",
+    "apkUrl": "https://github.com/sadboy007/zero-citychasers-release/releases/download/beta/beta_1.0.0debug.apk"
   },
   {
     "id": "com.zero.citychasers",
@@ -16,7 +16,7 @@
     "versionCode": 2,
     "versionName": "2.5.0ib",
     "sizeMb": 257,
-    "iconUrl": "raw.githubusercontent.com/sadboy007/lstore-catalog/main/icons/new_icon_g2upd2.png",
-    "apkUrl": "github.com/sadboy007/zero-citychasers-release/releases/download/internal-beta/beta_2.5.0internalBeta.apk"
+    "iconUrl": "https://raw.githubusercontent.com/sadboy007/lstore-catalog/main/icons/new_icon_g2upd2.png",
+    "apkUrl": "https://github.com/sadboy007/zero-citychasers-release/releases/download/internal-beta/beta_2.5.0internalBeta.apk"
   }
 ]
