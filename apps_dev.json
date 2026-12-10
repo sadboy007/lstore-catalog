@@ -1,0 +1,12 @@
+[
+  {
+    "id": "com.zero.citychasers",
+    "name": "Zero: City Chasers (Internal Beta)",
+    "description": "Закрытая бета-сборка для разработчиков и подписчиков (2.5.0ib)",
+    "versionCode": 2,
+    "versionName": "2.5.0ib",
+    "sizeMb": 257,
+    "iconUrl": "https://githubusercontent.com",
+    "apkUrl": "https://github.com"
+  }
+]
